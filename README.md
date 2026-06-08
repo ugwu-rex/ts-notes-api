@@ -10,7 +10,7 @@ RENDER_LINK
 ## GitHub Repository
 
 **Repository URL:**
-GITHUB_LINK
+[GITHUB_LINK](https://github.com/ugwu-rex/ts-notes-api.git)
 
 ---
 
@@ -137,8 +137,6 @@ src
 │   └── database.service.ts
 │
 │
-├── types\express
-│           └── index.d.ts
 │
 ├── utils
 │   └── custom-error.ts

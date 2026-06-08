@@ -4,6 +4,7 @@ import jwt from "jsonwebtoken";
 
 import User from "../models/user.model";
 
+
 export const register = async (
   req: Request,
   res: Response
