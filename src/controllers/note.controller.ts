@@ -2,7 +2,9 @@ import { Request, Response } from "express";
 import Note from "../models/note.model";
 
 export const getAllNotes = async (req: Request, res: Response) => {
-  const notes = await Note.find();
+  const notes = await Note.find({
+    user: req.user?.userId
+});
   res.status(200).json(notes);
 };
 
@@ -17,7 +19,11 @@ export const getNoteById = async (req: Request, res: Response) => {
 };
 
 export const createNote = async (req: Request, res: Response) => {
-  const note = await Note.create(req.body);
+  const note =
+ await Note.create({
+   ...req.body,
+   user: req.user?.userId
+ });
   res.status(201).json(note);
 };
 

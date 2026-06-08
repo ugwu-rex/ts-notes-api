@@ -7,6 +7,8 @@ export interface INote {
 
   category: Types.ObjectId;
 
+  user: Types.ObjectId;
+
   createdAt?: Date;
 
   updatedAt?: Date;
